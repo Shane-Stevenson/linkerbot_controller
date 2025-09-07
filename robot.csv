@@ -1,0 +1,109 @@
+Function,Function Address,Function Description,Permission,Value Range,Parameter Description
+Thumb_Pitch,0,Thumb Bending,Read/Write,0-255,Small value bends, large value extends
+Thumb_Yaw,1,Thumb Lateral Movement,Read/Write,0-255,Small value moves toward palm, large value moves away from palm
+Index_Pitch,2,Index Finger Bending,Read/Write,0-255,Small value bends, large value extends
+Middle_Pitch,3,Middle Finger Bending,Read/Write,0-255,Small value bends, large value extends
+Ring_Pitch,4,Ring Finger Bending,Read/Write,0-255,Small value bends, large value extends
+Little_Pitch,5,Little Finger Bending,Read/Write,0-255,Small value bends, large value extends
+Thumb_Roll,6,Thumb Rolling,Read/Write,0-255,Small value moves toward palm, large value moves away from palm
+Thumb_Pitch_Torque,7,Thumb Bending Torque,Read/Write,0-255,Joint torque
+Thumb_Yaw_Torque,8,Thumb Lateral Movement Torque,Read/Write,0-255,Joint torque
+Index_Pitch_Torque,9,Index Finger Bending Torque,Read/Write,0-255,Joint torque
+Middle_Pitch_Torque,10,Middle Finger Bending Torque,Read/Write,0-255,Joint torque
+Ring_Pitch_Torque,11,Ring Finger Bending Torque,Read/Write,0-255,Joint torque
+Little_Pitch_Torque,12,Little Finger Bending Torque,Read/Write,0-255,Joint torque
+Thumb_Roll_Torque,13,Thumb Rolling Torque,Read/Write,0-255,Joint torque
+Thumb_Pitch_Speed,14,Thumb Bending Speed,Read/Write,0-255,Joint speed
+Thumb_Yaw_Speed,15,Thumb Lateral Movement Speed,Read/Write,0-255,Joint speed
+Index_Pitch_Speed,16,Index Finger Bending Speed,Read/Write,0-255,Joint speed
+Middle_Pitch_Speed,17,Middle Finger Bending Speed,Read/Write,0-255,Joint speed
+Ring_Pitch_Speed,18,Ring Finger Bending Speed,Read/Write,0-255,Joint speed
+Little_Pitch_Speed,19,Little Finger Bending Speed,Read/Write,0-255,Joint speed
+Thumb_Roll_Speed,20,Thumb Rolling Speed,Read/Write,0-255,Joint speed
+Thumb_Pitch_Lock_Rotor_Threshold,21,Thumb Bending Stall Threshold,Read/Write,0-255,Threshold for triggering protection when corresponding joint is blocked
+Thumb_Yaw_Lock_Rotor_Threshold,22,Thumb Lateral Movement Stall Threshold,Read/Write,0-255,
+Index_Pitch_Lock_Rotor_Threshold,23,Index Finger Bending Stall Threshold,Read/Write,0-255,
+Middle_Pitch_Lock_Rotor_Threshold,24,Middle Finger Bending Stall Threshold,Read/Write,0-255,
+Ring_Pitch_Lock_Rotor_Threshold,25,Ring Finger Bending Stall Threshold,Read/Write,0-255,
+Little_Pitch_Lock_Rotor_Threshold,26,Little Finger Bending Stall Threshold,Read/Write,0-255,
+Thumb_Roll_Lock_Rotor_Threshold,27,Thumb Rolling Stall Threshold,Read/Write,0-255,
+Thumb_Pitch_Lock_Rotor_Time,28,Thumb Bending Stall Time,Read/Write,0-255,Duration for maintaining stall threshold for corresponding joint, larger value means longer time, value of 0 completely disables stall protection
+Thumb_Yaw_Lock_Rotor_Time,29,Thumb Lateral Movement Stall Time,Read/Write,0-255,
+Index_Pitch_Lock_Rotor_Time,30,Index Finger Bending Stall Time,Read/Write,0-255,
+Middle_Pitch_Lock_Rotor_Time,31,Middle Finger Bending Stall Time,Read/Write,0-255,
+Ring_Pitch_Lock_Rotor_Time,32,Ring Finger Bending Stall Time,Read/Write,0-255,
+Little_Pitch_Lock_Rotor_Time,33,Little Finger Bending Stall Time,Read/Write,0-255,
+Thumb_Roll_Lock_Rotor_Time,34,Thumb Rolling Stall Time,Read/Write,0-255,
+Thumb_Pitch_Lock_Rotor_Torque,35,Thumb Bending Stall Torque,Read/Write,0-255,Output torque for stall protection of corresponding joint, larger value means higher output torque
+Thumb_Yaw_Lock_Rotor_Torque,36,Thumb Lateral Movement Stall Torque,Read/Write,0-255,
+Index_Pitch_Lock_Rotor_Torque,37,Index Finger Bending Stall Torque,Read/Write,0-255,
+Middle_Pitch_Lock_Rotor_Torque,38,Middle Finger Bending Stall Torque,Read/Write,0-255,
+Ring_Pitch_Lock_Rotor_Torque,39,Ring Finger Bending Stall Torque,Read/Write,0-255,
+Little_Pitch_Lock_Rotor_Torque,40,Little Finger Bending Stall Torque,Read/Write,0-255,
+Thumb_Roll_Lock_Rotor_Torque,41,Thumb Rolling Stall Torque,Read/Write,0-255,
+Pressure_Sensing_Data_Selection,42,Pressure Sensor Data Selection,Read/Write,0-5,Select corresponding finger's pressure sensor data to read, data is read from input sensors
+Current_Thumb_Pitch,0,Current Thumb Bending,Read Only,0-255,Current joint position, small value bends, large value extends
+Current_Thumb_Yaw,1,Current Thumb Lateral Movement,Read Only,0-255,Current joint position, small value moves toward palm, large value moves away from palm
+Current_Index_Pitch,2,Current Index Finger Bending,Read Only,0-255,Current joint position, small value bends, large value extends
+Current_Middle_Pitch,3,Current Middle Finger Bending,Read Only,0-255,Current joint position, small value bends, large value extends
+Current_Ring_Pitch,4,Current Ring Finger Bending,Read Only,0-255,Current joint position, small value bends, large value extends
+Current_Little_Pitch,5,Current Little Finger Bending,Read Only,0-255,Current joint position, small value bends, large value extends
+Current_Thumb_Roll,6,Current Thumb Rolling,Read Only,0-255,Current joint position, small value moves toward palm, large value moves away from palm
+Current_Thumb_Pitch_Torque,7,Current Thumb Bending Current,Read Only,0-255,Current electrical current data for corresponding joint
+Current_Thumb_Yaw_Torque,8,Current Thumb Lateral Movement Current,Read Only,0-255,
+Current_Index_Pitch_Torque,9,Current Index Finger Bending Current,Read Only,0-255,
+Current_Middle_Pitch_Torque,10,Current Middle Finger Bending Current,Read Only,0-255,
+Current_Ring_Pitch_Torque,11,Current Ring Finger Bending Current,Read Only,0-255,
+Current_Little_Pitch_Torque,12,Current Little Finger Bending Current,Read Only,0-255,
+Current_Thumb_Roll_Torque,13,Current Thumb Rolling Current,Read Only,0-255,
+Current_Thumb_Pitch_Speed,14,Current Thumb Bending Speed,Read Only,0-255,Current speed data for corresponding joint
+Current_Thumb_Yaw_Speed,15,Current Thumb Lateral Movement Speed,Read Only,0-255,
+Current_Index_Pitch_Speed,16,Current Index Finger Bending Speed,Read Only,0-255,
+Current_Middle_Pitch_Speed,17,Current Middle Finger Bending Speed,Read Only,0-255,
+Current_Ring_Pitch_Speed,18,Current Ring Finger Bending Speed,Read Only,0-255,
+Current_Little_Pitch_Speed,19,Current Little Finger Bending Speed,Read Only,0-255,
+Current_Thumb_Roll_Speed,20,Current Thumb Rolling Speed,Read Only,0-255,
+Current_Thumb_Pitch_Temperature,21,Current Thumb Bending Temperature,Read Only,0-70,Current joint temperature data
+Current_Thumb_Yaw_Temperature,22,Current Thumb Lateral Movement Temperature,Read Only,0-70,
+Current_Index_Pitch_Temperature,23,Current Index Finger Bending Temperature,Read Only,0-70,
+Current_Middle_Pitch_Temperature,24,Current Middle Finger Bending Temperature,Read Only,0-70,
+Current_Ring_Pitch_Temperature,25,Current Ring Finger Bending Temperature,Read Only,0-70,
+Current_Little_Pitch_Temperature,26,Current Little Finger Bending Temperature,Read Only,0-70,
+Current_Thumb_Roll_Temperature,27,Current Thumb Rolling Temperature,Read Only,0-70,
+Current_Thumb_Pitch_Error_Code,28,Current Thumb Bending Error Code,Read Only,-,Current joint error code data, Other sensor
+Current_Thumb_Yaw_Error_Code,29,Current Thumb Lateral Movement Error Code,Read Only,-,
+Current_Index_Pitch_Error_Code,30,Current Index Finger Bending Error Code,Read Only,-,
+Current_Middle_Pitch_Error_Code,31,Current Middle Finger Bending Error Code,Read Only,-,
+Current_Ring_Pitch_Error_Code,32,Current Ring Finger Bending Error Code,Read Only,-,
+Current_Little_Pitch_Error_Code,33,Current Little Finger Bending Error Code,Read Only,-,
+Current_Thumb_Roll_Error_Code,34,Current Thumb Rolling Error Code,Read Only,-,
+Tip_Normal_Force_Thumb,35,Thumb Normal Force,Read Only,0-255,Corresponds to 0-20N
+Tip_Tangential_Force_Thumb,36,Thumb Tangential Force,Read Only,0-255,
+Tip_Tangential_Force_Dir_Thumb,37,Thumb Tangential Force Direction,Read Only,0-255,Value is 255 when no tangential pressure is detected, when tangential pressure is detected 0~127 corresponds to 0~359°
+Tip_Approach_Inc_Thumb,38,Thumb Proximity Change Value,Read Only,0-255,Value increases as distance to object decreases
+Tip_Normal_Force_Index,39,Index Finger Normal Force,Read Only,0-255,Corresponds to 0-20N
+Tip_Tangential_Force_Index,40,Index Finger Tangential Force,Read Only,0-255,
+Tip_Tangential_Force_Dir_Index,41,Index Finger Tangential Force Direction,Read Only,0-255,Value is 255 when no tangential pressure is detected, when tangential pressure is detected 0~127 corresponds to 0~359°
+Tip_Approach_Inc_Index,42,Index Finger Proximity Change Value,Read Only,0-255,Value increases as distance to object decreases
+Tip_Normal_Force_Middle,43,Middle Finger Normal Force,Read Only,0-255,Corresponds to 0-20N
+Tip_Tangential_Force_Middle,44,Middle Finger Tangential Force,Read Only,0-255,
+Tip_Tangential_Force_Dir_Middle,45,Middle Finger Tangential Force Direction,Read Only,0-255,Value is 255 when no tangential pressure is detected, when tangential pressure is detected 0~127 corresponds to 0~359°
+Tip_Approach_Inc_Middle,46,Middle Finger Proximity Change Value,Read Only,0-255,Value increases as distance to object decreases
+Tip_Normal_Force_Ring,47,Ring Finger Normal Force,Read Only,0-255,Corresponds to 0-20N
+Tip_Tangential_Force_Ring,48,Ring Finger Tangential Force,Read Only,0-255,
+Tip_Tangential_Force_Dir_Ring,49,Ring Finger Tangential Force Direction,Read Only,0-255,Value is 255 when no tangential pressure is detected, when tangential pressure is detected 0~127 corresponds to 0~359°
+Tip_Approach_Inc_Ring,50,Ring Finger Proximity Change Value,Read Only,0-255,Value increases as distance to object decreases
+Tip_Normal_Force_Little,51,Little Finger Normal Force,Read Only,0-255,Corresponds to 0-20N
+Tip_Tangential_Force_Little,52,Little Finger Tangential Force,Read Only,0-255,
+Tip_Tangential_Force_Dir_Little,53,Little Finger Tangential Force Direction,Read Only,0-255,Value is 255 when no tangential pressure is detected, when tangential pressure is detected 0~127 corresponds to 0~359°
+Tip_Approach_Inc_Little,54,Little Finger Proximity Change Value,Read Only,0-255,Value increases as distance to object decreases
+Pressure_Sensing_ID,55,Force Sensor ID,Read Only,0-5,Identifies corresponding finger force sensor: 1-5 corresponds to thumb to index finger, 0 means none, Huawei Sensor
+Pressure_Sensing_Specifications,56,Force Sensor Data Specifications,Read Only,-,Matrix sensor row/column data: upper 4 bits for rows, lower 4 bits for columns, currently 0xc6
+Pressure_Sensing_Data_Start,57,Force Sensor Data,Read Only,0-255,Pressure sensor data start - This section has continuous addresses, actual address reading is determined by actual length
+Pressure_Sensing_Data_End,152,Force Sensor Data,Read Only,0-255,Pressure sensor data end
+Hand_freedom,153,Version Number (same as label on robotic hand),Read Only,-,
+hand_version,154,Hand Version,Read Only,-,
+hand_number,155,Hand Number,Read Only,-,
+hand_direction,156,Hand Direction,Read Only,-,
+software_version,157,Software Version,Read Only,-,
+hardware_version,158,Hardware Version,Read Only,-,
